@@ -1,0 +1,11 @@
+Physical laws can be discovered by selecting the right combination on the table for crafting physics.
+
+![Phisical table](http://www.minecraft101.net/crafting/crafting-table-interface.png)
+
+If the right combination is chosen - a portrait appears. The physics that first discovered this law, and the formula is recorded in the [[journal]] of experimental physics.
+
+![Numbered physical elements](http://wiki.vg/images/7/7b/CraftingTable-slots.png)
+
+Such a small portrait will appear as the result of crafting. A detailed record will be in the magazine with the page in the textbook.
+
+![Newton](http://www.thegreats.info/wp-wins/uploads/2012/11/2.gif)
