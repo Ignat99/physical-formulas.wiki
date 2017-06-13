@@ -6,6 +6,6 @@ If the right combination is chosen - a portrait appears. The physics that first 
 
 ![Numbered physical elements](http://wiki.vg/images/7/7b/CraftingTable-slots.png)
 
-Such a small portrait will appear as the result of crafting. A detailed record will be in the magazine with the page in the textbook.
+Such a small portrait will appear as the result of crafting. A detailed record will be in the [[Journal]] with the link to page in the textbook ([[Physics Teacher's Manual]]).
 
 ![Newton](http://www.thegreats.info/wp-wins/uploads/2012/11/2.gif)
