@@ -13,3 +13,5 @@ To the water, the Helmholtz equation. Which is , also, called the Navier-Stokes 
 ![Helmholtz](http://pda.coollib.xyz/i/45/231845/pic207_01.png)
 
 To each block of material, you can add new [[Physical law]] and build on their basis new [[Machines]].
+
+If a [[Player]] tries to add an incorrect law to the block, he will receive links to pages in the [[Physics Teacher's Manual]] with text about the appropriate laws of physics.
