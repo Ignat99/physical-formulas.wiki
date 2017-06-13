@@ -12,4 +12,4 @@ To the water, the Helmholtz equation. Which is , also, called the Navier-Stokes 
 
 ![Helmholtz](http://pda.coollib.xyz/i/45/231845/pic207_01.png)
 
-To each block of material, you can add new [[Physical low]] and build on their basis new [[Machines]].
+To each block of material, you can add new [[Physical law]] and build on their basis new [[Machines]].
