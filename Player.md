@@ -1,1 +1,1 @@
-Avatar of a person with[[AI]], capable of learning.
+Avatar of a person with [[AI]], capable of learning.
