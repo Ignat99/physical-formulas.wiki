@@ -2,7 +2,7 @@ Crafts like a book with an apple (Newton).
 
 ![Apple](http://agmrus.ru/look.php?owadj=dudobac/kak-sozdat-svoyu-komandu-v-fifa-13-57841.jpg)
 
-+
+\+
 
 ![Book](http://minecraftgaming.ru/wp-content/uploads/2015/10/Book.png)
 
