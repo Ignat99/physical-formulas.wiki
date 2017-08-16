@@ -43,7 +43,7 @@ Below is a complete list of training materials for the 1st stage.
 
 is matched by a set of [[Physical law]]s.
 
-For example, the laws of reflection and refraction can be applied to glass.
+For example, the laws of reflection and refraction can be applied to [glass](http://homedevice.pro/silicon-dioxide/).
 
 ![Glass](http://www.minecraftguides.org/blocks/glass.png)
 
