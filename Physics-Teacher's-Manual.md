@@ -8,4 +8,9 @@ On Chemistry:
 
 On physics:
 
+<em>The further notes use links to the textbook Physics, Pearson Education Canada 2009</em>
+
+<a href="http://homedevice.pro/wp-content/uploads/2017/07/Pearson-Physics.pdf" target="_blank" rel="noopener">Pearson-Physics.pdf</a>
+
+
 Each country needs a [[Special locale setting]] in the Mod (MinePhys).
