@@ -6,7 +6,7 @@ An ordinary school textbook
 
 <a href="http://homedevice.pro/wp-content/uploads/2017/07/Chemistry_Z-textbook.pdf" target="_blank" rel="noopener">Chemistry_Z-textbook.pdf</a>
 
-## On physics:
+## On Physics:
 
 <em>The further notes use links to the textbook Physics, Pearson Education Canada 2009</em>
 
