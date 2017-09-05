@@ -2,5 +2,5 @@ Our informal introduction to the Geometric Algebra or Discrete Differential Form
 
 <ol>
  	<li><a href="http://homedevice.pro/clifford-algebra/" target="_blank" rel="noopener">INTRODUCTION. BASES OF THE SPATIAL ALGEBRA</a></li>
- 	<li><a href=" http://homedevice.pro/duality-in-spatial-algebra/" target="_blank" rel="noopener">Duality in Spatial Algebra</a></li>
+ 	<li><a href="http://homedevice.pro/duality-in-spatial-algebra/" target="_blank" rel="noopener">Duality in Spatial Algebra</a></li>
 </ol> 	
