@@ -1,4 +1,4 @@
-Our informal introduction to the Geometric Algebra and Discrete Differential Forms and Hypercomplex Numbers.
+Our informal introduction to The Geometric Algebra and The Discrete Differential Forms and Hypercomplex Numbers.
 
 <ol>
  	<li><a href="http://homedevice.pro/clifford-algebra/" target="_blank" rel="noopener">INTRODUCTION. BASES OF THE SPATIAL ALGEBRA</a></li>
