@@ -7,4 +7,3 @@ Our informal introduction to The Geometric Algebra and The Discrete Differential
 
 </ol> 	
 
-http://homedevice.pro/physical-simulation/
