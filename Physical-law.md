@@ -1,3 +1,5 @@
+Physics is based on [[Mathematics]]
+
 Physical laws can be discovered by selecting the right combination on the table for crafting physics.
 
 ![Phisical table](http://www.minecraft101.net/crafting/crafting-table-interface.png)
