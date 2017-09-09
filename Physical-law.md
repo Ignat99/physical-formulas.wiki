@@ -1,4 +1,4 @@
-Physics is based on [[Mathematics]]
+Physics is based on [[Mathematics]]. Achievements in Physics and Mathematics are applied to [[Robotics]]
 
 Physical laws can be discovered by selecting the right combination on the table for crafting physics.
 
