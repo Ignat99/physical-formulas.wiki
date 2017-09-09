@@ -6,3 +6,5 @@ We use several types of robots. All of them are controlled and transmit telemetr
  	<li><a href="http://homedevice.pro/novice-bio-robot-set/" target="_blank" rel="noopener">Components for professional robotics for prototyping from the brand Olimex</a></li>
 
 </ol> 	
+
+[Textbook on Robotics with elements of Physics.](https://github.com/Ignat99/physical-formulas/wiki/Physics-Teacher's-Manual).
