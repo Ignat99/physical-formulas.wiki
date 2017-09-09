@@ -7,4 +7,4 @@ We use several types of robots. All of them are controlled and transmit telemetr
 
 </ol> 	
 
-[Textbook on Robotics with elements of Physics.](https://github.com/Ignat99/physical-formulas/wiki/Physics-Teacher's-Manual).
+With the theory of robotics for children, you can get acquainted with the [Textbook on Robotics with elements of Physics.](https://github.com/Ignat99/physical-formulas/wiki/Physics-Teacher's-Manual)
