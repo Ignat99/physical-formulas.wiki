@@ -1,0 +1,8 @@
+We use several types of robots. All of them are controlled and transmit telemetry through the Meincraft environment.
+
+<ol>
+ 	<li><a href="http://homedevice.pro/minecraft-robot/" target="_blank" rel="noopener">Our flagship. Robot-level robot championship. The famous brand Runorobot</a></li>
+ 	<li><a href="http://homedevice.pro/lego-boost/" target="_blank" rel="noopener">The most modern stream model in the market of robots from the brand Lego</a></li>
+ 	<li><a href="http://homedevice.pro/novice-bio-robot-set/" target="_blank" rel="noopener">Components for professional robotics for prototyping from the brand Olimex</a></li>
+
+</ol> 	
