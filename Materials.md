@@ -34,6 +34,7 @@ Below is a complete list of training materials for the 1st stage.
  	<li><a href="http://homedevice.pro/carbonate/" target="_blank" rel="noopener">CARBONATE</a></li>
  	<li><a href="http://homedevice.pro/kaolinite/" target="_blank" rel="noopener">KAOLINITE</a></li>
  	<li><a href="http://homedevice.pro/cobalt-aluminate/" target="_blank" rel="noopener">COBALT ALUMINATE</a></li>
+        <li><a href="http://homedevice.pro/beryl/" target="_blank" rel="noopener">BERYL</a></li>
  	<li><a href="http://homedevice.pro/triglyceride/" target="_blank" rel="noopener">TRIGLYCERIDE</a></li>
  	<li><a href="http://homedevice.pro/psilocybin/" target="_blank" rel="noopener">PSILOCYBIN</a></li>
  	<li><a href="http://homedevice.pro/cucurbitacin/" target="_blank" rel="noopener">CUCURBITACIN</a></li>
