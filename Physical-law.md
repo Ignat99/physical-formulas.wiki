@@ -15,4 +15,5 @@ Such a small portrait will appear as the result of crafting. A detailed record w
 3. [[Newton's second law]]
 4. [[Pascal's_law]]
 5. [[Conservation of energy]]
+6. [[Power (physics)]]
 
