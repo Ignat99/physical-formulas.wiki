@@ -13,4 +13,5 @@ Such a small portrait will appear as the result of crafting. A detailed record w
 1. [[Euler's formula (kinematics of a rigid body)]]
 2. [[Archimedes' principle]]
 3. [[Newton's second law]]
+4. [[Pascal's_law]]
 
