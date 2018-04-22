@@ -10,10 +10,7 @@ If the right combination is chosen - a portrait appears. The physics that first 
 
 Such a small portrait will appear as the result of crafting. A detailed record will be in the [[Journal]] with the link to page in the textbook ([[Physics Teacher's Manual]]).
 
-[[Euler's formula (kinematics of a rigid body)]]
+1. [[Euler's formula (kinematics of a rigid body)]]
 
-![Euler](http://homedevice.pro/wp-content/uploads/2018/04/eiler.jpg)
+2. [[Newton's second law]]
 
-[[Newton's second law]]
-
-![Newton](http://www.thegreats.info/wp-wins/uploads/2012/11/2.gif)
