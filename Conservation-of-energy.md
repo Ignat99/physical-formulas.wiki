@@ -10,4 +10,5 @@
 
 Полная Система Физических Величин, если Бог даст, будет представленна в Моде позднее. Полная система имеет 16 клеток в каждой графе.
 
-![](http://homedevice.pro/wp-content/uploads/2018/04/Joule.jpg)
+![Joule](http://homedevice.pro/wp-content/uploads/2018/04/Joule.jpg)
+Joule
