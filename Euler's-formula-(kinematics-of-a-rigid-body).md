@@ -11,3 +11,4 @@
 Скорость. Третья горизонтальная линия, клетка номер четыре.
 
 ![Euler](http://homedevice.pro/wp-content/uploads/2018/04/eiler.jpg)
+Euler
