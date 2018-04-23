@@ -1,6 +1,6 @@
 Crafts like a book with an apple (Newton).
 
-![Apple](http://agmrus.ru/look.php?owadj=dudobac/kak-sozdat-svoyu-komandu-v-fifa-13-57841.jpg)
+![Apple](http://homedevice.pro/wp-content/uploads/2018/04/Apple.png)
 
 \+
 
