@@ -7,3 +7,4 @@
 Время - первая графа, клетка три.
 
 ![Watt](http://homedevice.pro/wp-content/uploads/2018/04/Watt.jpg)
+Watt
