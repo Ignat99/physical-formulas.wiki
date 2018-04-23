@@ -7,3 +7,4 @@
 Ускорение - четвертая графа, клетка пять.
 
 ![Newton](http://www.thegreats.info/wp-wins/uploads/2012/11/2.gif)
+Newton
