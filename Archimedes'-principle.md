@@ -7,3 +7,4 @@
 Объем - вторая графа, клетка один.
 
 ![Archimed](http://homedevice.pro/wp-content/uploads/2018/04/Archimed.png)
+Archimed
