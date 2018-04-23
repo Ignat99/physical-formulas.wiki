@@ -9,3 +9,4 @@
 Площадь - вторая графа, вторая клетка.
 
 ![Pascal](http://homedevice.pro/wp-content/uploads/2018/04/Pascal.jpg)
+Pascal
