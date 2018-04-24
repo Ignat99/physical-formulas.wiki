@@ -1,6 +1,6 @@
 # Мощность равна отношению работы ко времени, за которое она была совершена
 
-![Craft_Euler](http://homedevice.pro/wp-content/uploads/2018/04/kraft_Euler.png)
+![Craft_Watt](http://homedevice.pro/wp-content/uploads/2018/04/kraft_Watt.png)
 
 Мощность (N) измеряеться в Watt - первая графа, клетка четыре.
 
