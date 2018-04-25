@@ -28,4 +28,4 @@ A set of blocks that have a certain [[Form]] and physical properties ([[Physical
 
 As a result, some machines can get mobility, like [Mob](https://www.youtube.com/watch?v=tn4w982Gb-o)s.
 
-http://www.youtube.com/watch?v=tn4w982Gb-o
+[![Mob](http://img.youtube.com/vi/tn4w982Gb-o/0.jpg)](http://www.youtube.com/watch?v=tn4w982Gb-o "Robot Mob")
